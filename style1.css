@@ -8,18 +8,22 @@
 body {
   background-color: var(--background-color); 
   color: var(--text-color);
-    font-family: 'Inter', sans-serif;
+    font-family: 'Helvetica Neue', sans-serif;
     font-weight: 400;
     /* letter-spacing: 0.01em; */
+    line-height: 1.5em;
 
   }
   
   h1, h2, h3, .nav-item a {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Helvetica Neue', sans-serif;
     font-weight: 400;
     /* letter-spacing: 0.02em; */
   }
 
+  b {
+  font-weight: 900;
+}
 /* 
 .gallery-item {
   display: block;
@@ -93,7 +97,7 @@ margin-top: 1rem;
   background-color: rgb(255, 255, 255);
   background: transparent;
   color: #000000;
-  font-family:     font-family: 'Inter', sans-serif;
+  font-family:     font-family: 'Helvetica Neue', sans-serif;
   font-weight: 400;
   
 }
@@ -274,6 +278,14 @@ text-decoration-line: underline;
   text-align: center;
 }
 
+
+.nav-title {
+  display: block;
+  padding: 0.25rem 0;
+  color: #98d9ff;
+  font-weight: 600;
+}
+
 .notification-badge {
   background-color: rgba(5, 5, 5, 0.7);
   float: right;
@@ -363,3 +375,4 @@ footer#copyright {
   margin-top: 3rem;
   padding-top: 1rem;
 }
+
