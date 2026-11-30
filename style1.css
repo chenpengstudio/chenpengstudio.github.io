@@ -1,14 +1,94 @@
+@font-face {
+  font-family: 'AutomataMono';
+  src: url('fonts/automata-mono/AutomataMono-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AutomataMono';
+  src: url('fonts/automata-mono/AutomataMono-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AutomataMono';
+  src: url('fonts/automata-mono/AutomataMono-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AutomataMono';
+  src: url('fonts/automata-mono/AutomataMono-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AutomataMono';
+  src: url('fonts/automata-mono/AutomataMono-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AutomataMono';
+  src: url('fonts/automata-mono/AutomataMono-ThinItalic.ttf') format('truetype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AutomataMono';
+  src: url('fonts/automata-mono/AutomataMono-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AutomataMono';
+  src: url('fonts/automata-mono/AutomataMono-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AutomataMono';
+  src: url('fonts/automata-mono/AutomataMono-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AutomataMono';
+  src: url('fonts/automata-mono/AutomataMono-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
 :root {
   --background-color: rgb(255,255,255);
-  --text-color: #000000;
+  --text-color: #3a3029;
   --lightbox: rgb(255, 255, 255);
-  --carousel-text: #000000;
+  --carousel-text: #3a3029;
 }
 
 body {
   background-color: var(--background-color); 
   color: var(--text-color);
-    font-family: 'Helvetica Neue', sans-serif;
+    font-family: 'AutomataMono', monospace;
     font-weight: 400;
     /* letter-spacing: 0.01em; */
     line-height: 1.5em;
@@ -16,7 +96,7 @@ body {
   }
   
   h1, h2, h3, .nav-item a {
-    font-family: 'Helvetica Neue', sans-serif;
+    font-family: 'AutomataMono', monospace;
     font-weight: 400;
     /* letter-spacing: 0.02em; */
   }
@@ -96,12 +176,13 @@ margin-top: 1rem;
   padding-left: 5%; /* Add some padding */
   background-color: rgb(255, 255, 255);
   background: transparent;
-  color: #000000;
-  font-family:     font-family: 'Helvetica Neue', sans-serif;
-  font-weight: 400;
-  
 }
 
+.container-title h1,
+.container-title h2,
+.container-title h3 {
+  color: #000000; /* Set the text color for all headings inside .container-title */
+}
 
 .lightbox-modal .modal-content {
   background-color: white;
@@ -207,23 +288,11 @@ margin-top: 1rem;
 
 
 a:link,a:visited,a:active {
-  color: black;
+  color: #cb9d07;
   background-color: transparent;
   text-decoration: none;
 }
 
-/* a.active {
-  font-weight: bold;
-}
-
-a:hover {
-  font-weight: bolder;  
-  background-color: transparent;
-  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='48' viewport='0 0 100 100' style='fill:black;font-size:16px;'><text y='50%'>🐶</text></svg>")
-  16 16, auto;
-} */
-
-/* navigation bar */
 
 .gfg {
   height: 50px;
@@ -238,7 +307,7 @@ margin-top: 0;
 }
 
 .mynav li a {
-  color: #000000;
+  color: #3a3029;
   text-decoration: none;
   width: 100%;
   display: block;
@@ -264,13 +333,13 @@ margin-top: 0;
 
 
 .mynav li a.active {
-  text-decoration: underline;
+  color: #cb9d07;
 }
 
 .mynav li a:hover {
   background: transparent;
-text-decoration-line: underline;
- 
+  color: #cb9d07;
+}
 }
 
 .mynav li a i {
@@ -282,7 +351,7 @@ text-decoration-line: underline;
 .nav-title {
   display: block;
   padding: 0.25rem 0;
-  color: #98d9ff;
+  color: #cb9d07;
   font-weight: 600;
 }
 
@@ -300,7 +369,7 @@ text-decoration-line: underline;
 }
 
 .font-color-grey {
-  color: rgb(178, 178, 178);
+  color: #c5b272;
 }
 
 
@@ -368,8 +437,7 @@ text-decoration-line: underline;
   margin-top: 0 !important;
 }
 
-a:hover {
-  text-decoration: underline;
+
 }
 footer#copyright {
   margin-top: 3rem;
