@@ -4,9 +4,12 @@ html.setAttribute('data-bs-theme', 'dark');
 document.addEventListener('DOMContentLoaded', () => {
   // --- Create LightBox
   const galleryGrid = document.querySelector(".gallery-grid");
+  const lightboxModal = document.getElementById("lightbox-modal");
+  // Safeguard: pages without a gallery/lightbox (about, cv, contact, ...) skip the lightbox setup
+  if (!galleryGrid || !lightboxModal) return;
+
   const links = galleryGrid.querySelectorAll("a");
   const imgs = galleryGrid.querySelectorAll("img");
-  const lightboxModal = document.getElementById("lightbox-modal");
   const bsModal = new bootstrap.Modal(lightboxModal);
   const modalBody = lightboxModal.querySelector(".lightbox-content");
 
