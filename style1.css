@@ -500,6 +500,7 @@ footer#copyright {
 
 @media (max-width: 767px) {
   .row-head { grid-template-columns: 1fr; }
+  .row-title { white-space: normal; overflow: visible; text-overflow: clip; }
   .row-panel { grid-template-columns: 1fr; row-gap: 1rem; }
   .row-panel .slideshow-stage, .row-text { grid-column: 1; }
   .row-panel .slideshow-stage { width: 100%; }
